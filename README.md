@@ -20,12 +20,12 @@ A hands-on virtual lab environment built using VMware to practice core Windows S
 *Server now is joined to a "Domain" no more "Workgroup"
 <img width="3840" height="1784" alt="changed Workgroup to Domain" src="https://github.com/user-attachments/assets/2ce17d48-a503-4d55-8f62-936baa7357a4" />
 
-## I will be join two Windows 11 Pro client Machines to the Domain
+## I will be joining two Windows 11 Pro client Machines to the Domain
 <img width="3837" height="1852" alt="image" src="https://github.com/user-attachments/assets/5315cfa2-e92f-4065-baee-70630485c4e8" />
 <img width="3831" height="1854" alt="image" src="https://github.com/user-attachments/assets/9d9d9107-89a0-4659-a449-21879f9d3429" />
 
 ## I will Troubleshoot the problem that resist Clients to Join the Domain 
-*I identified that the problem from PC1 & PC2 is that the DNS IP is the same as the gateway IP that prevents the Clients to join the Domain
+*I identified h the problem from PC1 & PC2 is that the DNS IP is the same as the gateway IP that prevents the Clients to join the Domain
 <img width="2391" height="1614" alt="image" src="https://github.com/user-attachments/assets/d77d0865-f5a7-42f8-91e4-9bd1f77d4000" />
 <img width="2725" height="1293" alt="image" src="https://github.com/user-attachments/assets/744f9e13-f5da-4de7-a8ba-fca60806020d" />
 

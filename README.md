@@ -44,15 +44,35 @@ A hands-on virtual lab environment built using VMware to practice core Windows S
 ## Checking that Both clients appear on Active Directory Users and Computers
 <img width="3740" height="1670" alt="image" src="https://github.com/user-attachments/assets/e5b0554a-bdb5-488c-b510-d75dcca5909d" />
 
+## 1 How to Create and organize Organizational Units (OUs), Users, Management of Reset Disable and Expiration of change passwords
+* The goal of this lab is to understand how organizational Units are created while prioritizing the management of passowords.
+* If I were to explain what is (OUs) in simple terms, "OUs" are Active Directory containers that help you to "Organize Users and Computers by department, role or location".
+They help us "Apply policies selectively"-for example, restrict software installation for Department like Sales while allowing Department of IT to manage Applications. It simplifies the "Administration of accounts and devices together" unlike devices that are in a Workgroup
 
+## 1.1 Creating our first Organizational Unit
+* while inside the Server Manager , Go to "Tools" and select "Active Directory Users & Computers". Click on "homelab.local" but maybe yours will be named differently. The selection of the "homelab.lab" should have a blue boarder shaded to show that it is selected  
+<img width="3832" height="1781" alt="image" src="https://github.com/user-attachments/assets/ec8d3515-15a3-4071-9c3d-dcc2beb53240" />
 
+* Right click on "homelab.local" and select "New" and go to the option of "Organisational Unit"
+<img width="3820" height="1815" alt="image" src="https://github.com/user-attachments/assets/239e19c3-e385-4e05-8f70-90ad42f6eb32" />
 
+* Once Selected it will ask you the name of OU, I prefer to name it SALES. (CAUTION :- ALWAYS LEAVE THE "PROTECT CONTAINER FROM ACCIDENTAL DELETION TICK ✔ ON). 😂Think about it as an intern in the company and I delete the SALES Container what will happen "Users will lose Access, Computers lose Domain Trust" We do not want that 🤦‍♂️
+<img width="3806" height="1797" alt="image" src="https://github.com/user-attachments/assets/2d27a0ce-d022-40fa-b272-2d19850da691" />
 
+* Now that the SALES container appears under the "homelab.local".
+<img width="3837" height="1795" alt="image" src="https://github.com/user-attachments/assets/3a0487c7-d0e4-4822-b3be-48dd21ab9db8" />
 
-* Create and organize Organizational Units (OUs), users, and security groups.
+*Sometimes lets say your IT Manager tasks you to delete OU container, to delete an OU container. You go to "View" and select "Advanced features". 
+*Pay attention to the display of normal appearance of how things appear compare to how when you have selected the "View and Advanced features"
+*The Advanced features allows you to delete the OU, once done, unclick the Advanced features
+<img width="3837" height="1795" alt="image" src="https://github.com/user-attachments/assets/204492b9-5542-480c-b75b-d2231b045f67" />
+<img width="3803" height="1792" alt="image" src="https://github.com/user-attachments/assets/c1764c1b-4f9d-49e8-88ba-b106339960bc" />
 
-* Implement and test Group Policy Objects (GPOs) for security and workstation management.
-* Automate repetitive administrative tasks using PowerShell.
+*For learning 📖 purposes I have created four OUs "SALES, QUALITY ASSURANCE , HUMAN RESOURCE and INFORMATION TECH
+<img width="3816" height="1814" alt="image" src="https://github.com/user-attachments/assets/eb9f3aad-2f54-44e1-9f39-d96f771c3925" />
+
+## 1.2 We will be Creating and Managing Users in Active Directory
+
 
 
 

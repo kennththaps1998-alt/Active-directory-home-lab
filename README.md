@@ -72,23 +72,37 @@ They help us "Apply policies selectively"-for example, restrict software install
 <img width="3816" height="1814" alt="image" src="https://github.com/user-attachments/assets/eb9f3aad-2f54-44e1-9f39-d96f771c3925" />
 
 ## 1.2 We will be Creating and Managing Users in Active Directory
+* So previously I learned how to create "Organizational Unit", now I will be adding/joining users into OUs in our Active Directory. 
+* To add a user to OU, first go to "Tools" and Select "Active Directory Users & Computers", Select the OU you going to join the User too, right click and go to "New" and Select "User".
+<img width="1678" height="1044" alt="image" src="https://github.com/user-attachments/assets/49fc9135-b708-49c4-a368-0d0824fafc9b" />
+
+* Pop up Screen with "New Object-User will appear then you enter the credentials of the new User, according to the organization's policy for that Department or OU. After entering the credentials you click "Next Button"
+<img width="1675" height="1043" alt="image" src="https://github.com/user-attachments/assets/eec69c7c-45b8-4f73-bb19-fef95b327556" />
+
+## Because of this is a "homelab" I will be creating alot of Users, for simplicity of passwords, I will be creating short passwords, Users will not change their passwords on their next logon stage. But I will show how to change/troubleshoot the error message regarding the "Windows cannot set the password for HR1 because the password does not meet the password policy requirement, minimum password length & Complexity.
+*Once entered password for the user, click next, followed by finish and the error message will appear.
+<img width="1674" height="1044" alt="image" src="https://github.com/user-attachments/assets/39aada79-bbe6-41ec-9f8e-9a6201da6e00" />
+<img width="795" height="564" alt="image" src="https://github.com/user-attachments/assets/8a37b5db-6ca8-480e-952d-aa9911d3e8e1" />
+<img width="1671" height="1015" alt="image" src="https://github.com/user-attachments/assets/827a230e-9b95-4f71-ac18-93b40233755f" />
+
+## ⚠⚠ NOTE:- Remember in the real job, changing the default settings of "Password Policy" can create a cybersecurity vulnerability for Hackers to brute force the weak passwords of the user machines, keep in mind that this can map to "Mitre Att&ck T1110.003 – Password Spraying & 1110.001 – Password Guessing" ⚠⚠
+
+ * 👆 To troubleshoot the error message, go to "Tools on Server Manager" and go to "Group Policy Management" click the Domain and expand it, click the "Default Domain Policy and click eidt.
+<img width="1672" height="1043" alt="image" src="https://github.com/user-attachments/assets/498bbc0b-f866-4287-a700-b1f23be6c40b" />
+
+* Clicks on Policies and go to "Windows Settings" and expand it. 
+<img width="908" height="661" alt="image" src="https://github.com/user-attachments/assets/5ecea858-1727-4aa5-b5f3-7fefcaabe7f4" />
+
+* followed by clicking the "Security Settings"
+<img width="1832" height="919" alt="image" src="https://github.com/user-attachments/assets/116ebed8-7c5a-4072-aa86-6f9ec209238f" />
+
+* Go to "Account Policies" and click "Password Policy"
+<img width="791" height="588" alt="image" src="https://github.com/user-attachments/assets/703c50e3-ab4a-4f0b-9090-49be5e0dd666" />
 
 
 
 
 
 
-## 📂 Repository Contents
-* `/scripts` – PowerShell scripts for bulk user creation and OU management.
-* `/docs` – Step-by-step VMware setup guides, network topology, and troubleshooting notes.
-* `/gpo` – Documentation of applied Group Policies and security baselines.
 
-## 🚀 Key Skills Practiced
-* Active Directory Users and Computers (ADUC)
-* Group Policy Management Console (GPMC)
-* VMware Virtual Networking & Snapshots
-* NTFS & Share Permissions
-* Basic PowerShell Scripting for AD# Active Directory Home Lab (VMware)
-
-A hands-on virtual lab environment built using VMware to practice core Windows Server administration, Active Directory Domain Services (AD DS), and identity management concepts.
 

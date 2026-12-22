@@ -99,9 +99,22 @@ They help us "Apply policies selectively"-for example, restrict software install
 * Go to "Account Policies" and click "Password Policy"
 <img width="791" height="588" alt="image" src="https://github.com/user-attachments/assets/703c50e3-ab4a-4f0b-9090-49be5e0dd666" />
 
+** Note :- because this is a "homelab" I will set the following "Enforce password history" , "Minimum password age", "Minimum password length" to 0 && disable "Password must meet complexity requirements", but in real working life this should be enforced in an organization.
+<img width="294" height="250" alt="image" src="https://github.com/user-attachments/assets/f08e3969-ba7c-450d-b8ad-b5cff4c9e295" />
+<img width="297" height="238" alt="image" src="https://github.com/user-attachments/assets/c827a9f4-25c5-4865-98bc-65403b2abb70" />
+<img width="397" height="288" alt="image" src="https://github.com/user-attachments/assets/c8a0ce36-4e62-419a-98e1-7da088606302" />
+<img width="354" height="253" alt="image" src="https://github.com/user-attachments/assets/5b507ae4-b9e8-4c35-b95a-8d7da36d18c6" />
 
+* To update the configurations we just did, we go to "Terminal(Admin)" and type this command "gpupdate"
+<img width="1169" height="654" alt="image" src="https://github.com/user-attachments/assets/d9a3c8fb-6263-48f8-a587-a703a15be7aa" />
 
-
+* Now we going to create users for each OU, HR, SALES & IT 
+<img width="453" height="375" alt="image" src="https://github.com/user-attachments/assets/6d0d8683-de57-4f9f-b2ba-3e637b8fc5ce" />
+<img width="435" height="369" alt="image" src="https://github.com/user-attachments/assets/b63efae5-8c89-4a62-8e09-18c813e48d50" />
+<img width="432" height="379" alt="image" src="https://github.com/user-attachments/assets/897bf268-0843-43a4-ac69-fb631775a6fb" />
+<img width="748" height="515" alt="image" src="https://github.com/user-attachments/assets/58b3ea0d-3145-48e0-905d-26f52911d75e" />
+<img width="745" height="516" alt="image" src="https://github.com/user-attachments/assets/e3e7f0e9-adc5-471e-92e9-659dbb9e03e8" />
+<img width="742" height="519" alt="image" src="https://github.com/user-attachments/assets/94b167a2-ed04-498e-8420-ff39eee07ce2" />
 
 
 
